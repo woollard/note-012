@@ -1,0 +1,85 @@
+{
+ "about": "Every quantitative value printed in Experiment Note 12, transcribed from the note at its printed precision. analysis/reproduce_note.py recomputes each from the frozen records and compares at this precision. Nothing here is used as an input to any computation.",
+ "counts": {
+  "controlled_prefix_items": 3584,
+  "model_generated_prefix_items": 723,
+  "item_depth_observations": 21535,
+  "primary_families": 384,
+  "primary_items": 768,
+  "c0_bitwise_comparisons": 420,
+  "determinism_checks": 48
+ },
+ "copy_accuracy_pct_each_P": "100",
+ "primary": {
+  "target|P3-P1": {
+   "estimate_pp": "0.13"
+  },
+  "target|P5-P3": {
+   "estimate_pp": "-0.13"
+  },
+  "progress|P3-P1": {
+   "estimate_pp": "22.7",
+   "ci95_pp": [
+    "21.0",
+    "24.4"
+   ],
+   "p_holm": "0.0004"
+  },
+  "progress|P5-P3": {
+   "estimate_pp": "0.65",
+   "ci95_pp": [
+    "-0.72",
+    "2.02"
+   ]
+  },
+  "equivalent_remaining_contrasts": 3,
+  "equivalence_margin": 0.1,
+  "strict_progress_identical": true
+ },
+ "post_hoc_FULL_r2": {
+  "stay_pct_P1": "97.5",
+  "advance_one_pct_P3": "45.6",
+  "target_count_P3": 1,
+  "next_state_mass_pct": {
+   "1": "1.8",
+   "3": "42.7",
+   "5": "43.7"
+  },
+  "target_mass_below_pct": 1,
+  "trajectories_pct": {
+   "Stable": "42.4",
+   "One advance, stable": "47.8",
+   "Advance, reversal": "9.1",
+   "Successive advances": "0.4",
+   "Other": "0.3"
+  },
+  "next_state_to_target_trajectories": 0
+ },
+ "context": {
+  "state_only_target_pct_r1_P3": "57.0",
+  "full_prefix_target_pct_r1_P3": "4.7",
+  "decoy_mass_r2": {
+   "from": "0.75",
+   "to": "0.89"
+  },
+  "wrong_state_correct_target_predictions": 0
+ },
+ "reproducibility": {
+  "freeze_tag": "n12b-v1-manifest",
+  "freeze_commit_short": "3175466",
+  "checkpoint_revision_short": "c90921bd",
+  "transformers": "5.24.0",
+  "torch": "2.9.1",
+  "cuda": "12.9"
+ },
+ "documented_discrepancies": [
+  {
+   "id": "progress-P3-P1-ci95-upper",
+   "where": "Abstract and Section 3: progress P3 - P1, 95% CI upper bound",
+   "note_prints": "24.4",
+   "frozen_record": "runs/n12b/run-20261125T153834Z/ANALYSIS.json primary.primary['progress|P3-P1'].ci95[1] = 0.24348958333333334",
+   "correct_at_printed_precision": "24.3",
+   "explanation": "0.2434896 is 24.349 percentage points, which rounds to 24.3 at one decimal. The printed 24.4 matches rounding a four-decimal value (0.2435) a second time; the manuscript evidence table showed four-decimal intervals. The frozen analysis, the interval itself and every verdict are unaffected; only the printed bound differs, by one in the last digit."
+  }
+ ]
+}

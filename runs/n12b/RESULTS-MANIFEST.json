@@ -1,0 +1,27 @@
+{
+ "results": "n12b-v1 execution results",
+ "session": "20261125T154034Z-b778d420",
+ "freeze_tag": "n12b-v1-manifest",
+ "freeze_commit": "317546648452beb9fed1dc48a6cac197c0707319",
+ "manifest_sha256": "88476dbd6250b25aae82690b15cadd6754900072f436541b931d8633a475d0e1",
+ "infrastructure_commit": "13899c01dc26eaa04ba94e466837b9eeb3a6be8e",
+ "analysis_command": "python3 -I tools/analyze_n12b.py runs/n12b/run-20261125T153834Z  (tools/analyze_n12b.py, src/n12b/score.py, src/n12b/stats.py byte-identical to the tag)",
+ "analysis_reproduced_from_clean_tag_worktree": true,
+ "files": {
+  "runs/n12b/run-20261125T153834Z/ANALYSIS.json": "021a0e17c807b2c3d3df701a05a8a120135c01f7d914b932f1c1f3d3114392c9",
+  "runs/n12b/run-20261125T153834Z/code/bench.py": "941f9ff8c955549d3466249999c8d9fe631ee25a9809810ce4e44af73b480dc6",
+  "runs/n12b/run-20261125T153834Z/code/diagnostic_stimuli.json": "0aece62bbbf9bbc760e1333d0d424b29ba243e11e158d980cdc58c73fd10b910",
+  "runs/n12b/run-20261125T153834Z/code/n12b_bundle.tar.gz": "67391e2f367835d7ac9d75b999805f7794fcf6b4d2c51d3d44fd6d8773157451",
+  "runs/n12b/run-20261125T153834Z/code/requirements-spike.txt": "8934125d879fa1e672d28250f1069e404d4ce74fec98a87bbab8b348ca0f23a0",
+  "runs/n12b/run-20261125T153834Z/env_setup.txt": "1963c3343d90fdbd5681655da7acb1cd526e04d8ec44a5fafb5d94f798ee9b28",
+  "runs/n12b/run-20261125T153834Z/n12-spike.log": "b45158107a57d43e6b3869e9faf6565e802627d23b24b42b242fbad80e587d1c",
+  "runs/n12b/run-20261125T153834Z/pip-freeze.txt": "fad283ec76ba54582f1ee94223c5a822cd3e766317cd42aa736c84d886805ef1",
+  "runs/n12b/run-20261125T153834Z/raw_c0.20261125T154034Z-b778d420.jsonl": "011b2cf695ae4895c59edaa0c74107c662d206d28b1323311f43b02406697c76",
+  "runs/n12b/run-20261125T153834Z/raw_c0_archived_diag.20261125T154034Z-b778d420.jsonl": "bf31c61aafb144277485065e7c6cac9cb496769ab0263138435064f56de77e8e",
+  "runs/n12b/run-20261125T153834Z/raw_c1.jsonl": "f10d9440cbc4efd456eccd8d8aae3dc9a51c7f3bae1def0faf5a0c6d97b5d929",
+  "runs/n12b/run-20261125T153834Z/raw_c2.jsonl": "e7e9e9a47bc9518f301e44e44aa4893c6bd3476fd1bc4e7d2c53e296c0710aff",
+  "runs/n12b/run-20261125T153834Z/results.json": "8262c4c527485c0b6cc4ab8e08779fe187df85558572b9b4bf3f8bba34a79da4",
+  "runs/n12b/run-20261125T153834Z/status/done": "b3b0320e92337cdc4e136346f839619ad4934a00abb40c1d51de928fdea98a3a",
+  "runs/n12b/run-20261125T153834Z/status/started": "0a813624fc3b344fde70eda759bb5153a3b266f7d42991fc2735de98d506df1d"
+ }
+}

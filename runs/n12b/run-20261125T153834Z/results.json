@@ -1,0 +1,551 @@
+{
+ "C0": {
+  "archived_argmax_agree": 1.0,
+  "max_abs_logit": 0.0,
+  "n_comparisons": 468,
+  "n_failed": 0,
+  "pass": true
+ },
+ "C1": [
+  {
+   "block": 0,
+   "items": 64,
+   "s": 34.37782311439514
+  },
+  {
+   "block": 1,
+   "items": 64,
+   "s": 33.91257858276367
+  },
+  {
+   "block": 2,
+   "items": 64,
+   "s": 34.437416791915894
+  },
+  {
+   "block": 3,
+   "items": 64,
+   "s": 33.83165621757507
+  },
+  {
+   "block": 4,
+   "items": 64,
+   "s": 34.08584141731262
+  },
+  {
+   "block": 5,
+   "items": 64,
+   "s": 34.6885929107666
+  },
+  {
+   "block": 6,
+   "items": 64,
+   "s": 34.28831148147583
+  },
+  {
+   "block": 7,
+   "items": 64,
+   "s": 34.29236459732056
+  },
+  {
+   "block": 8,
+   "items": 64,
+   "s": 34.09014964103699
+  },
+  {
+   "block": 9,
+   "items": 64,
+   "s": 34.08250665664673
+  },
+  {
+   "block": 10,
+   "items": 64,
+   "s": 34.275567293167114
+  },
+  {
+   "block": 11,
+   "items": 64,
+   "s": 34.122345209121704
+  },
+  {
+   "block": 12,
+   "items": 64,
+   "s": 34.77937912940979
+  },
+  {
+   "block": 13,
+   "items": 64,
+   "s": 35.050272703170776
+  },
+  {
+   "block": 14,
+   "items": 64,
+   "s": 34.46020483970642
+  },
+  {
+   "block": 15,
+   "items": 64,
+   "s": 34.739564418792725
+  },
+  {
+   "block": 16,
+   "items": 64,
+   "s": 34.32571792602539
+  },
+  {
+   "block": 17,
+   "items": 64,
+   "s": 34.78195881843567
+  },
+  {
+   "block": 18,
+   "items": 64,
+   "s": 34.65203547477722
+  },
+  {
+   "block": 19,
+   "items": 64,
+   "s": 34.53991341590881
+  },
+  {
+   "block": 20,
+   "items": 64,
+   "s": 34.5170521736145
+  },
+  {
+   "block": 21,
+   "items": 64,
+   "s": 34.26493048667908
+  },
+  {
+   "block": 22,
+   "items": 64,
+   "s": 34.25038957595825
+  },
+  {
+   "block": 23,
+   "items": 64,
+   "s": 34.67727851867676
+  },
+  {
+   "block": 24,
+   "items": 64,
+   "s": 35.0290641784668
+  },
+  {
+   "block": 25,
+   "items": 64,
+   "s": 34.585530519485474
+  },
+  {
+   "block": 26,
+   "items": 64,
+   "s": 34.820759296417236
+  },
+  {
+   "block": 27,
+   "items": 64,
+   "s": 34.468621253967285
+  },
+  {
+   "block": 28,
+   "items": 64,
+   "s": 34.92352271080017
+  },
+  {
+   "block": 29,
+   "items": 64,
+   "s": 34.936407804489136
+  },
+  {
+   "block": 30,
+   "items": 64,
+   "s": 35.15837550163269
+  },
+  {
+   "block": 31,
+   "items": 64,
+   "s": 34.170268058776855
+  },
+  {
+   "block": 32,
+   "items": 64,
+   "s": 34.24032258987427
+  },
+  {
+   "block": 33,
+   "items": 64,
+   "s": 34.384318828582764
+  },
+  {
+   "block": 34,
+   "items": 64,
+   "s": 35.11482906341553
+  },
+  {
+   "block": 35,
+   "items": 64,
+   "s": 35.47757267951965
+  },
+  {
+   "block": 36,
+   "items": 64,
+   "s": 34.60300970077515
+  },
+  {
+   "block": 37,
+   "items": 64,
+   "s": 34.39605140686035
+  },
+  {
+   "block": 38,
+   "items": 64,
+   "s": 34.58706212043762
+  },
+  {
+   "block": 39,
+   "items": 64,
+   "s": 35.067941427230835
+  },
+  {
+   "block": 40,
+   "items": 64,
+   "s": 35.331167697906494
+  },
+  {
+   "block": 41,
+   "items": 64,
+   "s": 34.402289390563965
+  },
+  {
+   "block": 42,
+   "items": 64,
+   "s": 34.75217604637146
+  },
+  {
+   "block": 43,
+   "items": 64,
+   "s": 34.35800743103027
+  },
+  {
+   "block": 44,
+   "items": 64,
+   "s": 35.351205587387085
+  },
+  {
+   "block": 45,
+   "items": 64,
+   "s": 34.80875611305237
+  },
+  {
+   "block": 46,
+   "items": 64,
+   "s": 34.77129125595093
+  },
+  {
+   "block": 47,
+   "items": 64,
+   "s": 34.822248220443726
+  },
+  {
+   "block": 48,
+   "items": 64,
+   "s": 34.99995541572571
+  },
+  {
+   "block": 49,
+   "items": 64,
+   "s": 35.1878387928009
+  },
+  {
+   "block": 50,
+   "items": 64,
+   "s": 34.99344778060913
+  },
+  {
+   "block": 51,
+   "items": 64,
+   "s": 35.39646553993225
+  },
+  {
+   "block": 52,
+   "items": 64,
+   "s": 35.13172435760498
+  },
+  {
+   "block": 53,
+   "items": 64,
+   "s": 34.79414463043213
+  },
+  {
+   "block": 54,
+   "items": 64,
+   "s": 34.61113238334656
+  },
+  {
+   "block": 55,
+   "items": 64,
+   "s": 34.568028688430786
+  }
+ ],
+ "C2": [
+  {
+   "block": 0,
+   "items": 64,
+   "s": 44.67635440826416
+  },
+  {
+   "block": 1,
+   "items": 64,
+   "s": 39.3360755443573
+  },
+  {
+   "block": 2,
+   "items": 64,
+   "s": 39.23179745674133
+  },
+  {
+   "block": 3,
+   "items": 64,
+   "s": 40.26195788383484
+  },
+  {
+   "block": 4,
+   "items": 64,
+   "s": 40.50953388214111
+  },
+  {
+   "block": 5,
+   "items": 64,
+   "s": 41.87144231796265
+  },
+  {
+   "block": 6,
+   "items": 64,
+   "s": 40.1524920463562
+  },
+  {
+   "block": 7,
+   "items": 64,
+   "s": 41.13556456565857
+  },
+  {
+   "block": 8,
+   "items": 64,
+   "s": 40.5165159702301
+  },
+  {
+   "block": 9,
+   "items": 64,
+   "s": 42.43226337432861
+  },
+  {
+   "block": 10,
+   "items": 64,
+   "s": 40.662657022476196
+  },
+  {
+   "block": 11,
+   "items": 19,
+   "s": 13.646236419677734
+  }
+ ],
+ "errors": [],
+ "execution": {
+  "C1": {
+   "items_total": 3584,
+   "resumed": 0,
+   "to_run": 3584
+  },
+  "C2": {
+   "items_total": 723,
+   "resumed": 0,
+   "to_run": 723
+  }
+ },
+ "finished": 1795624065.9382784,
+ "integrity": {
+  "checked": [
+   "n12b/run_n12b.py",
+   "n12b/acceptance_criteria.json",
+   "n12b/n12b_stimuli.json",
+   "n12b/archived_pilot_nocot_ref.json",
+   "src/n12b/__init__.py",
+   "src/n12b/shared_forward.py",
+   "spike/bench.py",
+   "spike/diagnostic_stimuli.json",
+   "spike/requirements-spike.txt"
+  ],
+  "manifest_sha256": "88476dbd6250b25aae82690b15cadd6754900072f436541b931d8633a475d0e1",
+  "ok": true,
+  "status": "FROZEN at git tag n12b-v1-manifest (owner approval 2026-11-25); launch requires separate approval",
+  "tokenizer_sha256_frozen": "7f332727f9a3f093dd452a39cc978e6757627e5dad1b0673aa4e75174f236dd6"
+ },
+ "load": {
+  "class": "AutoModelForMultimodalLM",
+  "load_s": 3.050541400909424
+ },
+ "per_P": {},
+ "resume": {
+  "C1": {
+   "accepted": 0,
+   "dropped_invalid": 0,
+   "dropped_unparseable": 0,
+   "duplicates_identical": 0,
+   "file": "raw_c1.jsonl",
+   "present": false
+  },
+  "C2": {
+   "accepted": 0,
+   "dropped_invalid": 0,
+   "dropped_unparseable": 0,
+   "duplicates_identical": 0,
+   "file": "raw_c2.jsonl",
+   "present": false
+  }
+ },
+ "schema": "n12b-results-v1",
+ "session": "20261125T154034Z-b778d420",
+ "stages": {
+  "S0": {
+   "arch_supported": true,
+   "bf16_matmul_ok": true,
+   "capability": [
+    12,
+    0
+   ],
+   "cuda": "12.9",
+   "device": "cuda",
+   "gpu": "NVIDIA RTX PRO 6000 Blackwell Server Edition",
+   "gpu_total_mem_gb": 101.973819392,
+   "nvidia_smi": "NVIDIA RTX PRO 6000 Blackwell Server Edition, 580.178.04, 97887 MiB",
+   "platform": "Linux-7.0.0-1017-gcp-x86_64-with-glibc2.39",
+   "python": "3.12.3 (main, Aug 31 2026, 10:18:26) [GCC 13.3.0]",
+   "torch": "2.9.1+cu129",
+   "torch_arch_list": [
+    "sm_70",
+    "sm_75",
+    "sm_80",
+    "sm_86",
+    "sm_90",
+    "sm_100",
+    "sm_120",
+    "compute_120"
+   ],
+   "transformers": "5.24.0"
+  },
+  "S0b_gate": {
+   "P1": {
+    "V2": true,
+    "V3": true,
+    "V4": true,
+    "V5": true,
+    "V6_repeatable": true,
+    "class": "AutoModelForMultimodalLM",
+    "generate_ok": true,
+    "load_s": 0.19405508041381836,
+    "verify_all_ok": true
+   },
+   "P3": {
+    "V2": true,
+    "V3": true,
+    "V4": true,
+    "V5": true,
+    "V6_repeatable": true,
+    "class": "AutoModelForMultimodalLM",
+    "generate_ok": true,
+    "load_s": 0.17226576805114746,
+    "verify_all_ok": true
+   },
+   "config_download_s": 1.1768083572387695,
+   "ok": true
+  },
+  "S1": {
+   "bytes": 19526019168,
+   "download_s": 64.61184406280518,
+   "hash_s": 10.440978527069092,
+   "path": "/var/n12/hf/hub/models--thinkingmachines--TML-d24-varloop-research/snapshots/c90921bd5f78df6c8168173b9f8a3a850320c594",
+   "sha256_ok": true
+  }
+ },
+ "started": 1795621234.6027544,
+ "stimuli_sha256": "d57cd99ae7ca7ef63efdb8d4fe5502f9821aaa54723de6191c668d1a76b08da9",
+ "tokenizer_check": {
+  "frozen": "7f332727f9a3f093dd452a39cc978e6757627e5dad1b0673aa4e75174f236dd6",
+  "ok": true,
+  "sha256": "7f332727f9a3f093dd452a39cc978e6757627e5dad1b0673aa4e75174f236dd6"
+ },
+ "updated": 1795624065.9382844,
+ "verify_log": [
+  {
+   "P": 1,
+   "V2": 24,
+   "V4": 24,
+   "V5": 25,
+   "all_ok": true,
+   "fp": [
+    "d2f84fa57386b642",
+    "5612845ca8e84721",
+    "612baabed7612611"
+   ],
+   "t": 1795621377.6551406
+  },
+  {
+   "P": 2,
+   "V2": 36,
+   "V4": 36,
+   "V5": 37,
+   "all_ok": true,
+   "fp": [
+    "ec100f9c1243336d",
+    "caee7371f5cf7d36",
+    "23a9a5b0b94b12f9"
+   ],
+   "t": 1795621391.517074
+  },
+  {
+   "P": 3,
+   "V2": 48,
+   "V4": 48,
+   "V5": 49,
+   "all_ok": true,
+   "fp": [
+    "89a293c040ab49ca",
+    "3aa42edb94cb7bfd",
+    "1ca69364b2f068fc"
+   ],
+   "t": 1795621411.7915196
+  },
+  {
+   "P": 4,
+   "V2": 60,
+   "V4": 60,
+   "V5": 61,
+   "all_ok": true,
+   "fp": [
+    "f0c34e6467cd3456",
+    "b4dc61badac95ef2",
+    "f1312e270e452c3f"
+   ],
+   "t": 1795621444.006623
+  },
+  {
+   "P": 5,
+   "V2": 72,
+   "V4": 72,
+   "V5": 73,
+   "all_ok": true,
+   "fp": [
+    "1f62afc1a967f571",
+    "dc8d65b781cf43ff",
+    "6291a034155e36f9"
+   ],
+   "t": 1795621477.1148176
+  }
+ ],
+ "versions": {
+  "torch": "2.9.1+cu129",
+  "transformers": "5.24.0"
+ },
+ "wall_s": 2831.335524082184
+}

@@ -1,0 +1,23 @@
+{
+ "checked_utc": "2026-11-25",
+ "method": "read-only HEAD requests to huggingface.co resolve/<revision>/<file> (X-Linked-ETag = sha256 for LFS files) and the model API",
+ "revision": "c90921bd5f78df6c8168173b9f8a3a850320c594",
+ "api_revision_sha": "c90921bd5f78df6c8168173b9f8a3a850320c594",
+ "tokenizer.json": {
+  "upstream_sha256": "7f332727f9a3f093dd452a39cc978e6757627e5dad1b0673aa4e75174f236dd6",
+  "local_frozen_sha256": "7f332727f9a3f093dd452a39cc978e6757627e5dad1b0673aa4e75174f236dd6",
+  "size": 26178678,
+  "match": true
+ },
+ "model-00001-of-00001.safetensors": {
+  "upstream_sha256": "79e60b65c4f2a2a5acdb8e3c7b6994bf00da5477f45d18027afbfad752a64595",
+  "bench_pinned_sha256": "79e60b65c4f2a2a5acdb8e3c7b6994bf00da5477f45d18027afbfad752a64595",
+  "size": 19526019168,
+  "match": true
+ },
+ "config.json": {
+  "upstream_git_blob": "f05d31a6952614228c06b5f25490996432415fb0",
+  "note": "non-LFS; compared with git hash-object of sources/TML-d24-varloop-research/config.json"
+ },
+ "runtime_checks": "bench.s1_download pins the revision and verifies the shard sha256; run_n12b.check_tokenizer verifies the downloaded tokenizer.json against the frozen hash; both fatal on mismatch"
+}

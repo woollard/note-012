@@ -1,0 +1,566 @@
+{
+ "about": "How every original file in this public repository relates to the private research repository. The public repository is a new single-commit history; it is not the original repository and does not recreate its tags or commits.",
+ "original_repository": "private research repository (not published)",
+ "freeze": {
+  "tag": "n12b-v1-manifest",
+  "commit": "317546648452beb9fed1dc48a6cac197c0707319",
+  "date": "2026-11-25",
+  "manifest": "n12b/MANIFEST-n12b-v1.json",
+  "manifest_sha256": "88476dbd6250b25aae82690b15cadd6754900072f436541b931d8633a475d0e1"
+ },
+ "later_commits_used": {
+  "43879009aa1d278ec52d7277b44feb0ff79c3aab": "execution results (run-20261125T153834Z)",
+  "baa6f73217a0689dfa0b8207b73d064e6a736852": "post hoc exploratory analysis of the existing records (not pre-registered)"
+ },
+ "original_files": [
+  {
+   "path": "data/namepool-v1.json",
+   "source_commit": "317546648452beb9fed1dc48a6cac197c0707319",
+   "role": "n12b-v1-manifest (frozen)",
+   "sha256": "4a7bb4052126e79ef9ffcb4b7124f8270811f9ece4ed2cda3aea6438262a04de",
+   "bytes": 3293368,
+   "manifest_sha256_match": true
+  },
+  {
+   "path": "design/NOTE12B-PROTOCOL.md",
+   "source_commit": "317546648452beb9fed1dc48a6cac197c0707319",
+   "role": "n12b-v1-manifest (frozen)",
+   "sha256": "880263c2b112b470a1f544d8b88bc8b2417b0c8662135ee4e1244266a7abf891",
+   "bytes": 30629,
+   "manifest_sha256_match": true
+  },
+  {
+   "path": "design/REFERENCES-12b.bib",
+   "source_commit": "317546648452beb9fed1dc48a6cac197c0707319",
+   "role": "n12b-v1-manifest (frozen)",
+   "sha256": "a8444492be2d54fcf46c330f2d03d41ee6c5c9f50d1212f97de4079efd6532c1",
+   "bytes": 10692,
+   "manifest_sha256_match": true
+  },
+  {
+   "path": "design/budget_design_analysis.json",
+   "source_commit": "317546648452beb9fed1dc48a6cac197c0707319",
+   "role": "n12b-v1-manifest (frozen)",
+   "sha256": "6210ebf5db3b2d39c4da7b9b73ee92fb4dad84d5bf2aae0f1c3aceb6ba225fb0",
+   "bytes": 65006,
+   "manifest_sha256_match": true
+  },
+  {
+   "path": "n12b/PREFIX-EXAMPLES.md",
+   "source_commit": "317546648452beb9fed1dc48a6cac197c0707319",
+   "role": "n12b-v1-manifest (frozen)",
+   "sha256": "aebfae39445be8f874758723a326fb65bc8f100e4a0af38b1b66f85f0b478dcf",
+   "bytes": 5827,
+   "manifest_sha256_match": true
+  },
+  {
+   "path": "n12b/acceptance_criteria.json",
+   "source_commit": "317546648452beb9fed1dc48a6cac197c0707319",
+   "role": "n12b-v1-manifest (frozen)",
+   "sha256": "a6ff0c8654d56377bacb445af94e16a299489d160969855e21b550eb8ba49f20",
+   "bytes": 1816,
+   "manifest_sha256_match": true
+  },
+  {
+   "path": "n12b/archived_pilot_nocot_ref.json",
+   "source_commit": "317546648452beb9fed1dc48a6cac197c0707319",
+   "role": "n12b-v1-manifest (frozen)",
+   "sha256": "d64becd25051def9a942d8ce682ba2293806090bce825f7d904f29a14b898568",
+   "bytes": 617953,
+   "manifest_sha256_match": true
+  },
+  {
+   "path": "n12b/n12b_stimuli.json",
+   "source_commit": "317546648452beb9fed1dc48a6cac197c0707319",
+   "role": "n12b-v1-manifest (frozen)",
+   "sha256": "69387a7f470fe1a15be866a91daef2710476b204c4d72a82f45419e4f1d38367",
+   "bytes": 15596902,
+   "manifest_sha256_match": true
+  },
+  {
+   "path": "n12b/offline_shared_forward_check.json",
+   "source_commit": "317546648452beb9fed1dc48a6cac197c0707319",
+   "role": "n12b-v1-manifest (frozen)",
+   "sha256": "99ef7a84d9637da312c6d5d21483a5b499956b81da8d548cb9582fdd9165ed97",
+   "bytes": 7066,
+   "manifest_sha256_match": true
+  },
+  {
+   "path": "n12b/pin_verification.json",
+   "source_commit": "317546648452beb9fed1dc48a6cac197c0707319",
+   "role": "n12b-v1-manifest (frozen)",
+   "sha256": "81fb0e937ed126e16476daa087878176aed55ed256bec284384c3022f7f8d94e",
+   "bytes": 1189,
+   "manifest_sha256_match": true
+  },
+  {
+   "path": "n12b/power_final.json",
+   "source_commit": "317546648452beb9fed1dc48a6cac197c0707319",
+   "role": "n12b-v1-manifest (frozen)",
+   "sha256": "632b1e6925a37da3bd8e72c8fb3fc857e4263a343adedd4164f3734711557f33",
+   "bytes": 40679,
+   "manifest_sha256_match": true
+  },
+  {
+   "path": "n12b/power_simulation.json",
+   "source_commit": "317546648452beb9fed1dc48a6cac197c0707319",
+   "role": "n12b-v1-manifest (frozen)",
+   "sha256": "81aead1eaa721729869d1b102080cb0171fd7952e1c28db64be2e32b4c6f4b17",
+   "bytes": 56042,
+   "manifest_sha256_match": true
+  },
+  {
+   "path": "n12b/power_size_search.json",
+   "source_commit": "317546648452beb9fed1dc48a6cac197c0707319",
+   "role": "n12b-v1-manifest (frozen)",
+   "sha256": "3050c0e5e23832457ff223e8f90980a4741ab52deecda52111b659fae1f3575d",
+   "bytes": 7280,
+   "manifest_sha256_match": true
+  },
+  {
+   "path": "n12b/run_n12b.py",
+   "source_commit": "317546648452beb9fed1dc48a6cac197c0707319",
+   "role": "n12b-v1-manifest (frozen)",
+   "sha256": "a5216433577aac526f2a0626f173f13fee9b43f8aa9f69da5f43f340715c5d60",
+   "bytes": 19066,
+   "manifest_sha256_match": true
+  },
+  {
+   "path": "n12b/stimuli_validation.json",
+   "source_commit": "317546648452beb9fed1dc48a6cac197c0707319",
+   "role": "n12b-v1-manifest (frozen)",
+   "sha256": "fcdb30b05bd577675e7a6125fff3e99213b46adf185f417bd6785f39ddd68979",
+   "bytes": 1519,
+   "manifest_sha256_match": true
+  },
+  {
+   "path": "spike/bench.py",
+   "source_commit": "317546648452beb9fed1dc48a6cac197c0707319",
+   "role": "n12b-v1-manifest (frozen)",
+   "sha256": "941f9ff8c955549d3466249999c8d9fe631ee25a9809810ce4e44af73b480dc6",
+   "bytes": 23268,
+   "manifest_sha256_match": true
+  },
+  {
+   "path": "spike/diagnostic_stimuli.json",
+   "source_commit": "317546648452beb9fed1dc48a6cac197c0707319",
+   "role": "n12b-v1-manifest (frozen)",
+   "sha256": "0aece62bbbf9bbc760e1333d0d424b29ba243e11e158d980cdc58c73fd10b910",
+   "bytes": 23405,
+   "manifest_sha256_match": true
+  },
+  {
+   "path": "spike/requirements-spike.txt",
+   "source_commit": "317546648452beb9fed1dc48a6cac197c0707319",
+   "role": "n12b-v1-manifest (frozen)",
+   "sha256": "8934125d879fa1e672d28250f1069e404d4ce74fec98a87bbab8b348ca0f23a0",
+   "bytes": 327,
+   "manifest_sha256_match": true
+  },
+  {
+   "path": "src/n12/core.py",
+   "source_commit": "317546648452beb9fed1dc48a6cac197c0707319",
+   "role": "n12b-v1-manifest (frozen)",
+   "sha256": "677ce1438c6466e390b1a575973d43139912d53b9217c847c785ced333b8062a",
+   "bytes": 1113,
+   "manifest_sha256_match": true
+  },
+  {
+   "path": "src/n12/generate.py",
+   "source_commit": "317546648452beb9fed1dc48a6cac197c0707319",
+   "role": "n12b-v1-manifest (frozen)",
+   "sha256": "85e69652cf86e211c0255863943130a243b7a25cc123c05511d322f17f03f559",
+   "bytes": 6243,
+   "manifest_sha256_match": true
+  },
+  {
+   "path": "src/n12/oracle_check.py",
+   "source_commit": "317546648452beb9fed1dc48a6cac197c0707319",
+   "role": "n12b-v1-manifest (frozen)",
+   "sha256": "1d4272cfadc518dbd0183a7891d67e5d85ce39e6b7f44828522f70eda279900a",
+   "bytes": 1164,
+   "manifest_sha256_match": true
+  },
+  {
+   "path": "src/n12/render.py",
+   "source_commit": "317546648452beb9fed1dc48a6cac197c0707319",
+   "role": "n12b-v1-manifest (frozen)",
+   "sha256": "4a8cd4a990a59da0dade260a6b6a138a9fe21acf5d6a86d2168e551d7a3c085b",
+   "bytes": 1997,
+   "manifest_sha256_match": true
+  },
+  {
+   "path": "src/n12b/__init__.py",
+   "source_commit": "317546648452beb9fed1dc48a6cac197c0707319",
+   "role": "n12b-v1-manifest (frozen)",
+   "sha256": "eda72aa5c2cc68870364718d4db2889eed49e9f6632bb5388a905325b2f79adc",
+   "bytes": 101,
+   "manifest_sha256_match": true
+  },
+  {
+   "path": "src/n12b/score.py",
+   "source_commit": "317546648452beb9fed1dc48a6cac197c0707319",
+   "role": "n12b-v1-manifest (frozen)",
+   "sha256": "74026ac3c4cb4d67c00bd97470af13101fa3481d8ec7728724485a10a5e30f12",
+   "bytes": 7068,
+   "manifest_sha256_match": true
+  },
+  {
+   "path": "src/n12b/selfgen.py",
+   "source_commit": "317546648452beb9fed1dc48a6cac197c0707319",
+   "role": "n12b-v1-manifest (frozen)",
+   "sha256": "31b5d967e77e51d52729ad42dc3b3e52f7bc2f0de910b38e9baf741a987e52d2",
+   "bytes": 2780,
+   "manifest_sha256_match": true
+  },
+  {
+   "path": "src/n12b/shared_forward.py",
+   "source_commit": "317546648452beb9fed1dc48a6cac197c0707319",
+   "role": "n12b-v1-manifest (frozen)",
+   "sha256": "422f51a487b4aecee7db7db47b2d6720b2bc7f521f6dda3e83e1db21383ae2eb",
+   "bytes": 6903,
+   "manifest_sha256_match": true
+  },
+  {
+   "path": "src/n12b/stats.py",
+   "source_commit": "317546648452beb9fed1dc48a6cac197c0707319",
+   "role": "n12b-v1-manifest (frozen)",
+   "sha256": "68c2ece46adfd54d0ce31b11d3cf4527d2c9ce77ff4276fa61ec2cfc641ed222",
+   "bytes": 6658,
+   "manifest_sha256_match": true
+  },
+  {
+   "path": "src/n12b/stimuli.py",
+   "source_commit": "317546648452beb9fed1dc48a6cac197c0707319",
+   "role": "n12b-v1-manifest (frozen)",
+   "sha256": "6c1d68bff73573e50daaff8644c5dd3e7f16c8133dbfb927b536f65064689a3b",
+   "bytes": 6935,
+   "manifest_sha256_match": true
+  },
+  {
+   "path": "tests/test_n12b.py",
+   "source_commit": "317546648452beb9fed1dc48a6cac197c0707319",
+   "role": "n12b-v1-manifest (frozen)",
+   "sha256": "6731cb613c425e545127f80fe3e153792c933fe7f9fa3d2377030ca3a468b88f",
+   "bytes": 15640,
+   "manifest_sha256_match": true
+  },
+  {
+   "path": "tests/test_n12b_analysis.py",
+   "source_commit": "317546648452beb9fed1dc48a6cac197c0707319",
+   "role": "n12b-v1-manifest (frozen)",
+   "sha256": "d1e202d2e82b8885f5c1b8bbf2a7391340ab041732dcf8a629cd040edb2d642e",
+   "bytes": 2513,
+   "manifest_sha256_match": true
+  },
+  {
+   "path": "tests/test_n12b_runner_resume.py",
+   "source_commit": "317546648452beb9fed1dc48a6cac197c0707319",
+   "role": "n12b-v1-manifest (frozen)",
+   "sha256": "dfffef3b12ba3e40cfb01e5e5d7f19cc6fbc3a3326d196de771ae43c774f8e6d",
+   "bytes": 5625,
+   "manifest_sha256_match": true
+  },
+  {
+   "path": "tests/test_n12b_shared_forward.py",
+   "source_commit": "317546648452beb9fed1dc48a6cac197c0707319",
+   "role": "n12b-v1-manifest (frozen)",
+   "sha256": "d460e4bce8c5ec8339edc7d36c6be297e7728611682dc73fda0918d2f138a4c8",
+   "bytes": 4877,
+   "manifest_sha256_match": true
+  },
+  {
+   "path": "tools/analyze_budget_design.py",
+   "source_commit": "317546648452beb9fed1dc48a6cac197c0707319",
+   "role": "n12b-v1-manifest (frozen)",
+   "sha256": "9349f4896ea8ebbc03f0edfdf1a8e8a567af874a2b20be1cd3356a30054751be",
+   "bytes": 5354,
+   "manifest_sha256_match": true
+  },
+  {
+   "path": "tools/analyze_n12b.py",
+   "source_commit": "317546648452beb9fed1dc48a6cac197c0707319",
+   "role": "n12b-v1-manifest (frozen)",
+   "sha256": "a4b9fea61952d5a6a8e604aa23be46779f32d5e28e41fd665e78ee6720b37005",
+   "bytes": 13689,
+   "manifest_sha256_match": true
+  },
+  {
+   "path": "tools/build_n12b_manifest.py",
+   "source_commit": "317546648452beb9fed1dc48a6cac197c0707319",
+   "role": "n12b-v1-manifest (frozen)",
+   "sha256": "f630b71ca4fadefc4dda4a8fd9b27f67c452a2492b0f5775ebddc389d54c7e73",
+   "bytes": 6056,
+   "manifest_sha256_match": true
+  },
+  {
+   "path": "tools/build_n12b_stimuli.py",
+   "source_commit": "317546648452beb9fed1dc48a6cac197c0707319",
+   "role": "n12b-v1-manifest (frozen)",
+   "sha256": "e5bf887c7aefc9bf493b2580fda3c51cdf08952a684dc2c6cdc4b0b5a180f655",
+   "bytes": 5703,
+   "manifest_sha256_match": true
+  },
+  {
+   "path": "tools/power_n12b.py",
+   "source_commit": "317546648452beb9fed1dc48a6cac197c0707319",
+   "role": "n12b-v1-manifest (frozen)",
+   "sha256": "1ac2b44aa8c57eddb39cc86dff632dcaffc79c6f532d470c356a2b704b5eaf67",
+   "bytes": 8993,
+   "manifest_sha256_match": true
+  },
+  {
+   "path": "tools/power_n12b_size.py",
+   "source_commit": "317546648452beb9fed1dc48a6cac197c0707319",
+   "role": "n12b-v1-manifest (frozen)",
+   "sha256": "d080028b0a42ad8e65f0a6347b7039f695d0e0469f4b06320e3bd6c8e1c15758",
+   "bytes": 2428,
+   "manifest_sha256_match": true
+  },
+  {
+   "path": "tools/report_shared_forward_tiny.py",
+   "source_commit": "317546648452beb9fed1dc48a6cac197c0707319",
+   "role": "n12b-v1-manifest (frozen)",
+   "sha256": "22867b47398c83f9bf90ce6e85b4df3d9dd25914774dd28cd21ba298430aea7f",
+   "bytes": 2106,
+   "manifest_sha256_match": true
+  },
+  {
+   "path": "tools/simulate_n12b_outputs.py",
+   "source_commit": "317546648452beb9fed1dc48a6cac197c0707319",
+   "role": "n12b-v1-manifest (frozen)",
+   "sha256": "d8bf1e535945ed1488a9bce267038d1dbec5c0f8e5fdac495f7773e9f88169ae",
+   "bytes": 2629,
+   "manifest_sha256_match": true
+  },
+  {
+   "path": "tools/validate_n12b_stimuli.py",
+   "source_commit": "317546648452beb9fed1dc48a6cac197c0707319",
+   "role": "n12b-v1-manifest (frozen)",
+   "sha256": "5456e2ad3b347b19dd42a376b89ae1c32f8590560f7e86e354ca76344016308f",
+   "bytes": 9209,
+   "manifest_sha256_match": true
+  },
+  {
+   "path": "tools/write_prefix_examples.py",
+   "source_commit": "317546648452beb9fed1dc48a6cac197c0707319",
+   "role": "n12b-v1-manifest (frozen)",
+   "sha256": "6f4bb8c071a676ab2e6e7c09034ca4af979119f7306c7cff81f57ef68283c727",
+   "bytes": 3136,
+   "manifest_sha256_match": true
+  },
+  {
+   "path": "n12b/MANIFEST-n12b-v1.json",
+   "source_commit": "317546648452beb9fed1dc48a6cac197c0707319",
+   "role": "n12b-v1-manifest (frozen)",
+   "sha256": "88476dbd6250b25aae82690b15cadd6754900072f436541b931d8633a475d0e1",
+   "bytes": 9631,
+   "manifest_sha256_match": null
+  },
+  {
+   "path": "pilot/pilot_stimuli.json",
+   "source_commit": "317546648452beb9fed1dc48a6cac197c0707319",
+   "role": "input to arm C2 (archived pilot-v1 traces, committed before the freeze)",
+   "sha256": "fd7f94bdbec3a0ef47b2c292663c708034b24aac5464930ecde38270e5d5bd9c",
+   "bytes": 356721,
+   "manifest_sha256_match": null
+  },
+  {
+   "path": "runs/pilot/pilot-v1-run1/raw_cot.jsonl",
+   "source_commit": "317546648452beb9fed1dc48a6cac197c0707319",
+   "role": "input to arm C2 (archived pilot-v1 traces, committed before the freeze)",
+   "sha256": "597947494c4c7a7bc2983e6943539a4c46a3bf15fb96adfadb7d4517d3daf695",
+   "bytes": 150183,
+   "manifest_sha256_match": null
+  },
+  {
+   "path": "runs/n12b/run-20261125T153834Z/ANALYSIS.json",
+   "source_commit": "43879009aa1d278ec52d7277b44feb0ff79c3aab",
+   "role": "execution record",
+   "sha256": "021a0e17c807b2c3d3df701a05a8a120135c01f7d914b932f1c1f3d3114392c9",
+   "bytes": 49189,
+   "manifest_sha256_match": null
+  },
+  {
+   "path": "runs/n12b/run-20261125T153834Z/results.json",
+   "source_commit": "43879009aa1d278ec52d7277b44feb0ff79c3aab",
+   "role": "execution record",
+   "sha256": "8262c4c527485c0b6cc4ab8e08779fe187df85558572b9b4bf3f8bba34a79da4",
+   "bytes": 8974,
+   "manifest_sha256_match": null
+  },
+  {
+   "path": "runs/n12b/run-20261125T153834Z/raw_c0.20261125T154034Z-b778d420.jsonl",
+   "source_commit": "43879009aa1d278ec52d7277b44feb0ff79c3aab",
+   "role": "execution record",
+   "sha256": "011b2cf695ae4895c59edaa0c74107c662d206d28b1323311f43b02406697c76",
+   "bytes": 129798,
+   "manifest_sha256_match": null
+  },
+  {
+   "path": "runs/n12b/run-20261125T153834Z/raw_c0_archived_diag.20261125T154034Z-b778d420.jsonl",
+   "source_commit": "43879009aa1d278ec52d7277b44feb0ff79c3aab",
+   "role": "execution record",
+   "sha256": "bf31c61aafb144277485065e7c6cac9cb496769ab0263138435064f56de77e8e",
+   "bytes": 53987,
+   "manifest_sha256_match": null
+  },
+  {
+   "path": "runs/n12b/run-20261125T153834Z/raw_c1.jsonl",
+   "source_commit": "43879009aa1d278ec52d7277b44feb0ff79c3aab",
+   "role": "execution record",
+   "sha256": "f10d9440cbc4efd456eccd8d8aae3dc9a51c7f3bae1def0faf5a0c6d97b5d929",
+   "bytes": 26342468,
+   "manifest_sha256_match": null
+  },
+  {
+   "path": "runs/n12b/run-20261125T153834Z/raw_c2.jsonl",
+   "source_commit": "43879009aa1d278ec52d7277b44feb0ff79c3aab",
+   "role": "execution record",
+   "sha256": "e7e9e9a47bc9518f301e44e44aa4893c6bd3476fd1bc4e7d2c53e296c0710aff",
+   "bytes": 5323905,
+   "manifest_sha256_match": null
+  },
+  {
+   "path": "runs/n12b/run-20261125T153834Z/pip-freeze.txt",
+   "source_commit": "43879009aa1d278ec52d7277b44feb0ff79c3aab",
+   "role": "execution record",
+   "sha256": "fad283ec76ba54582f1ee94223c5a822cd3e766317cd42aa736c84d886805ef1",
+   "bytes": 2543,
+   "manifest_sha256_match": null
+  },
+  {
+   "path": "runs/n12b/run-20261125T153834Z/env_setup.txt",
+   "source_commit": "43879009aa1d278ec52d7277b44feb0ff79c3aab",
+   "role": "execution record",
+   "sha256": "1963c3343d90fdbd5681655da7acb1cd526e04d8ec44a5fafb5d94f798ee9b28",
+   "bytes": 15,
+   "manifest_sha256_match": null
+  },
+  {
+   "path": "runs/n12b/run-20261125T153834Z/status/started",
+   "source_commit": "43879009aa1d278ec52d7277b44feb0ff79c3aab",
+   "role": "execution record",
+   "sha256": "0a813624fc3b344fde70eda759bb5153a3b266f7d42991fc2735de98d506df1d",
+   "bytes": 29,
+   "manifest_sha256_match": null
+  },
+  {
+   "path": "runs/n12b/run-20261125T153834Z/status/done",
+   "source_commit": "43879009aa1d278ec52d7277b44feb0ff79c3aab",
+   "role": "execution record",
+   "sha256": "b3b0320e92337cdc4e136346f839619ad4934a00abb40c1d51de928fdea98a3a",
+   "bytes": 26,
+   "manifest_sha256_match": null
+  },
+  {
+   "path": "runs/n12b/run-20261125T153834Z/code/bench.py",
+   "source_commit": "43879009aa1d278ec52d7277b44feb0ff79c3aab",
+   "role": "execution record",
+   "sha256": "941f9ff8c955549d3466249999c8d9fe631ee25a9809810ce4e44af73b480dc6",
+   "bytes": 23268,
+   "manifest_sha256_match": null
+  },
+  {
+   "path": "runs/n12b/run-20261125T153834Z/code/diagnostic_stimuli.json",
+   "source_commit": "43879009aa1d278ec52d7277b44feb0ff79c3aab",
+   "role": "execution record",
+   "sha256": "0aece62bbbf9bbc760e1333d0d424b29ba243e11e158d980cdc58c73fd10b910",
+   "bytes": 23405,
+   "manifest_sha256_match": null
+  },
+  {
+   "path": "runs/n12b/run-20261125T153834Z/code/requirements-spike.txt",
+   "source_commit": "43879009aa1d278ec52d7277b44feb0ff79c3aab",
+   "role": "execution record",
+   "sha256": "8934125d879fa1e672d28250f1069e404d4ce74fec98a87bbab8b348ca0f23a0",
+   "bytes": 327,
+   "manifest_sha256_match": null
+  },
+  {
+   "path": "runs/n12b/RESULTS-MANIFEST.json",
+   "source_commit": "43879009aa1d278ec52d7277b44feb0ff79c3aab",
+   "role": "execution record",
+   "sha256": "cfe2d45324c31ca1083d1a4f7d5709964f269f956c4995f1b2cf5f3f777f4371",
+   "bytes": 2455,
+   "manifest_sha256_match": null
+  },
+  {
+   "path": "tools/explore_n12b.py",
+   "source_commit": "baa6f73217a0689dfa0b8207b73d064e6a736852",
+   "role": "post hoc exploratory analysis",
+   "sha256": "1eb1412557a726de1236c73bf0e2b2ce6b5e899a43284de24cae91793280a3ff",
+   "bytes": 21410,
+   "manifest_sha256_match": null
+  },
+  {
+   "path": "runs/n12b/exploratory/EXPLORATORY-ANALYSIS.md",
+   "source_commit": "baa6f73217a0689dfa0b8207b73d064e6a736852",
+   "role": "post hoc exploratory analysis",
+   "sha256": "ee6fc13a88c2f7f73ca367a99fbf7a2b44472c1d8b497de7aa893e61d3c7fbc0",
+   "bytes": 18889,
+   "manifest_sha256_match": null
+  },
+  {
+   "path": "runs/n12b/exploratory/EXPLORATORY-TABLES.json",
+   "source_commit": "baa6f73217a0689dfa0b8207b73d064e6a736852",
+   "role": "post hoc exploratory analysis",
+   "sha256": "351c37d36a07fd15d91a5ade44e9d40d4786338a2793eac87ae77a084de5b838",
+   "bytes": 101874,
+   "manifest_sha256_match": null
+  },
+  {
+   "path": "runs/n12b/exploratory/exact_advancement.csv",
+   "source_commit": "baa6f73217a0689dfa0b8207b73d064e6a736852",
+   "role": "post hoc exploratory analysis",
+   "sha256": "60d0670dc9e5080db55b472042b847ebfaed0f53b18a177e9843de644aad39c7",
+   "bytes": 7059,
+   "manifest_sha256_match": null
+  },
+  {
+   "path": "runs/n12b/exploratory/trajectories.csv",
+   "source_commit": "baa6f73217a0689dfa0b8207b73d064e6a736852",
+   "role": "post hoc exploratory analysis",
+   "sha256": "0ebee0d588390ad95b401d6e8fac1343f7e57d134e8f944d08f21bd13309c6f4",
+   "bytes": 1012,
+   "manifest_sha256_match": null
+  }
+ ],
+ "manifest_files_not_redistributed": [
+  {
+   "path": "local/tokenizer/tokenizer.json",
+   "manifest_sha256": "7f332727f9a3f093dd452a39cc978e6757627e5dad1b0673aa4e75174f236dd6",
+   "reason": "upstream tokenizer artifact (Thinking Machines Lab); not redistributed; obtain from the pinned upstream revision and verify by sha256"
+  },
+  {
+   "path": "design/NOTE12B-PROPOSAL.md",
+   "manifest_sha256": "15e9242a2bc5cabc5704ce10c7f3ffbd7ca17930671a480caea4d9b85ba8b802",
+   "reason": "pre-freeze design proposal (alternative designs, budget planning); superseded by the frozen protocol"
+  },
+  {
+   "path": "n12b/cost_projection.json",
+   "manifest_sha256": "d65e0a3ffec82302b0ada01bfb57f87d4e4e659d731bb49480a1b8750deeac31",
+   "reason": "compute budget projection (private budget planning)"
+  },
+  {
+   "path": "tools/costs_n12b_v1.py",
+   "manifest_sha256": "7347785da3077c00763f8a34489220e5c6964274f3177e09d74c4fde8b075693",
+   "reason": "compute budget projection tool (private budget planning)"
+  }
+ ],
+ "publication_changes": {
+  "runs/n12b/run-20261125T153834Z/n12-spike.sanitized.log": {
+   "replaces": "runs/n12b/run-20261125T153834Z/n12-spike.log (not redistributed)",
+   "original_sha256": "b45158107a57d43e6b3869e9faf6565e802627d23b24b42b242fbad80e587d1c",
+   "published_sha256": "a55feaa20ed58c2d5c3bab89c51e134e6723a6135d45435c2df6ecce71263892",
+   "change": "private cloud project id, storage bucket and service account replaced by <PROJECT_ID>, gs://<RUN_BUCKET>, <SERVICE_ACCOUNT> (publication/sanitize_log.py); no other change"
+  }
+ },
+ "execution_records_not_redistributed": {
+  "runs/n12b/run-20261125T153834Z/code/n12b_bundle.tar.gz": "the code bundle uploaded to the VM. Before publication every one of its files was compared with the freeze commit: all 33 byte-identical. It also carries non-Note-12 modules and the budget projection, so it is not redistributed; its sha256 is in runs/n12b/RESULTS-MANIFEST.json",
+  "runs/n12b/LEDGER.json": "private spending ledger",
+  "runs/n12b/attempts.jsonl": "launch ledger (one attempt, outcome done); contains cost estimates and private storage paths",
+  "runs/n12b/provision-*.log, runs/n12b/supervisor-*.log": "provisioning and supervision logs; contain private cloud identifiers (see infra/README.md for a sanitized description)",
+  "runs/n12b/exploratory/figures/": "figures are not part of this artifact"
+ }
+}

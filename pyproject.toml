@@ -1,0 +1,35 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "note-012"
+version = "1.0.0"
+description = "Research artifact for Experiment Note 12: One More Step: Behavioral Progress Without Task Completion in a Looped Transformer"
+readme = "README.md"
+license = "Apache-2.0"
+authors = [{ name = "David M. Woollard" }]
+requires-python = ">=3.10"
+dependencies = []   # workflows A-F use the standard library only
+
+[project.optional-dependencies]
+# Byte-identical stimulus rebuild (analysis/regenerate_stimuli.py --tokenizer) and the frozen builder/validator
+# tests: the version that built the frozen stimuli.
+stimuli = ["tokenizers==0.22.2"]
+# Workflows G and H and the tiny-model tests: the versions installed on the original VM
+# (spike/requirements-spike.txt; torch was the image's 2.9.1+cu129). Use a separate environment from `stimuli`.
+gpu = [
+    "torch==2.9.1",
+    "transformers==5.24.0",
+    "accelerate==1.16.0",
+    "safetensors==0.8.0",
+    "tokenizers==0.23.3",
+    "huggingface_hub==2.4.0",
+]
+
+[project.urls]
+Note = "https://labs.standard.ai/notes/Note-12.pdf"
+Repository = "https://github.com/woollard/note-012"
+
+[tool.setuptools]
+packages = []

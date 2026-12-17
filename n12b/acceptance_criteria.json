@@ -1,0 +1,13 @@
+{
+ "description": "Pre-registered numerical acceptance criteria for the shared forward (arm C0). Every C0 item x P = 1..5 must satisfy ALL per-row criteria against an independent full forward at that P in the same session; otherwise STOP before C1, revise offline, and seek approval before re-running. Approximate outputs are never used.",
+ "dtype": "bfloat16 weights (experts dequantized), fp32 logits after softcap, eager attention, batch 1, no cache, logits at the forced-answer position",
+ "max_abs_logit": 0.05,
+ "max_abs_norm_logprob": 0.02,
+ "max_tv": 0.005,
+ "argmax_margin_min": 0.02,
+ "argmax_rule": "argmax over the 40 candidates must be identical whenever the direct forward's top-1 minus top-2 normalised log-prob margin is >= argmax_margin_min; below that margin identity is reported, not required",
+ "structural": "shared forward: 96 decoder-layer visits and 5 exits; each direct forward: V2-V5 structural checks at its P (12+12P visits, 60(P-1) message calls, 24+12(P-1) cache layers when cached, 13+12P hidden states)",
+ "determinism_baseline": "for 24 C0 items, a second direct forward at P=3 and P=5. If direct-vs-direct differences already exceed any tolerance above, the tolerances are unattainable on this hardware: STOP (do not loosen tolerances post hoc)",
+ "archived_reference": "diagnostic only: shared-forward P=1..5 on the 360 archived pilot-v1 no-CoT prompts vs their archived per-P first-token log-probs (different session). Reported: argmax agreement and max |delta normalised log-prob|. Not a gate, because the archived runs differ in session and order; the same-session independent forwards are the gate.",
+ "offline_tiny_model": "tests/test_n12b_shared_forward.py: fp32 max |logit diff| <= 1e-5; bf16 <= max_abs_logit; exits differ across P; 96 visits; config loop count ignored"
+}

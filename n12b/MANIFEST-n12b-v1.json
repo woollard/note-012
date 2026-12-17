@@ -1,0 +1,176 @@
+{
+ "design": {
+  "conditions": {
+   "FULL": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "HEADER": "r=k",
+   "IRREL": "r=k, length-matched (+-2 tokens) to FULL r=2",
+   "STATE": [
+    1,
+    2
+   ],
+   "WRONG": [
+    1,
+    2
+   ]
+  },
+  "effort": "low",
+  "families_full_design": 128,
+  "k_levels": [
+   4,
+   8
+  ],
+  "n_items": {
+   "main": 3584,
+   "self": 723,
+   "val": 84
+  },
+  "namespace": "n12b-v1",
+  "primary_supplement": {
+   "cells": [
+    "FULL r=0",
+    "FULL r=2"
+   ],
+   "families": 256,
+   "k": [
+    4,
+    8
+   ]
+  },
+  "stimuli_sha256": "d57cd99ae7ca7ef63efdb8d4fe5502f9821aaa54723de6191c668d1a76b08da9",
+  "window": 3
+ },
+ "execution": {
+  "atomic_unit": "one item = one JSONL line with all five per-P rows; block of 64 items flushed, fsynced, uploaded",
+  "ceiling_usd_inclusive": 5.0,
+  "counts": {
+   "C0_forwards": 624,
+   "C1_items": 3584,
+   "C2_items": 723,
+   "item_P_observations": 21535,
+   "primary_cell_items": 768,
+   "total_forwards": 4931
+  },
+  "expected_usd": 1.53,
+  "infrastructure": "startup/provision/supervisor committed separately after the tag; bundle built by git archive from the tag; runner integrity check against this manifest",
+  "max_run_minutes_per_launch": 150,
+  "order": "C0 -> C1 (primary cell + copy control first) -> C2; exit 3 and stop after C0 failure",
+  "resume": "Spot preemption only; at most one retry; C0 rerun every session; resumed lines validated (C0-passed session, same manifest/stimuli/versions, prompt hash, complete P set); identical duplicates dropped, conflicting duplicates fatal",
+  "worst_single_launch_usd": 4.13,
+  "zones": "us-east1 / us-west1 Spot"
+ },
+ "files": {
+  "data/namepool-v1.json": "4a7bb4052126e79ef9ffcb4b7124f8270811f9ece4ed2cda3aea6438262a04de",
+  "design/NOTE12B-PROPOSAL.md": "15e9242a2bc5cabc5704ce10c7f3ffbd7ca17930671a480caea4d9b85ba8b802",
+  "design/NOTE12B-PROTOCOL.md": "880263c2b112b470a1f544d8b88bc8b2417b0c8662135ee4e1244266a7abf891",
+  "design/REFERENCES-12b.bib": "a8444492be2d54fcf46c330f2d03d41ee6c5c9f50d1212f97de4079efd6532c1",
+  "design/budget_design_analysis.json": "6210ebf5db3b2d39c4da7b9b73ee92fb4dad84d5bf2aae0f1c3aceb6ba225fb0",
+  "local/tokenizer/tokenizer.json": "7f332727f9a3f093dd452a39cc978e6757627e5dad1b0673aa4e75174f236dd6",
+  "n12b/PREFIX-EXAMPLES.md": "aebfae39445be8f874758723a326fb65bc8f100e4a0af38b1b66f85f0b478dcf",
+  "n12b/acceptance_criteria.json": "a6ff0c8654d56377bacb445af94e16a299489d160969855e21b550eb8ba49f20",
+  "n12b/archived_pilot_nocot_ref.json": "d64becd25051def9a942d8ce682ba2293806090bce825f7d904f29a14b898568",
+  "n12b/cost_projection.json": "d65e0a3ffec82302b0ada01bfb57f87d4e4e659d731bb49480a1b8750deeac31",
+  "n12b/n12b_stimuli.json": "69387a7f470fe1a15be866a91daef2710476b204c4d72a82f45419e4f1d38367",
+  "n12b/offline_shared_forward_check.json": "99ef7a84d9637da312c6d5d21483a5b499956b81da8d548cb9582fdd9165ed97",
+  "n12b/pin_verification.json": "81fb0e937ed126e16476daa087878176aed55ed256bec284384c3022f7f8d94e",
+  "n12b/power_final.json": "632b1e6925a37da3bd8e72c8fb3fc857e4263a343adedd4164f3734711557f33",
+  "n12b/power_simulation.json": "81aead1eaa721729869d1b102080cb0171fd7952e1c28db64be2e32b4c6f4b17",
+  "n12b/power_size_search.json": "3050c0e5e23832457ff223e8f90980a4741ab52deecda52111b659fae1f3575d",
+  "n12b/run_n12b.py": "a5216433577aac526f2a0626f173f13fee9b43f8aa9f69da5f43f340715c5d60",
+  "n12b/stimuli_validation.json": "fcdb30b05bd577675e7a6125fff3e99213b46adf185f417bd6785f39ddd68979",
+  "spike/bench.py": "941f9ff8c955549d3466249999c8d9fe631ee25a9809810ce4e44af73b480dc6",
+  "spike/diagnostic_stimuli.json": "0aece62bbbf9bbc760e1333d0d424b29ba243e11e158d980cdc58c73fd10b910",
+  "spike/requirements-spike.txt": "8934125d879fa1e672d28250f1069e404d4ce74fec98a87bbab8b348ca0f23a0",
+  "src/n12/core.py": "677ce1438c6466e390b1a575973d43139912d53b9217c847c785ced333b8062a",
+  "src/n12/generate.py": "85e69652cf86e211c0255863943130a243b7a25cc123c05511d322f17f03f559",
+  "src/n12/oracle_check.py": "1d4272cfadc518dbd0183a7891d67e5d85ce39e6b7f44828522f70eda279900a",
+  "src/n12/render.py": "4a8cd4a990a59da0dade260a6b6a138a9fe21acf5d6a86d2168e551d7a3c085b",
+  "src/n12b/__init__.py": "eda72aa5c2cc68870364718d4db2889eed49e9f6632bb5388a905325b2f79adc",
+  "src/n12b/score.py": "74026ac3c4cb4d67c00bd97470af13101fa3481d8ec7728724485a10a5e30f12",
+  "src/n12b/selfgen.py": "31b5d967e77e51d52729ad42dc3b3e52f7bc2f0de910b38e9baf741a987e52d2",
+  "src/n12b/shared_forward.py": "422f51a487b4aecee7db7db47b2d6720b2bc7f521f6dda3e83e1db21383ae2eb",
+  "src/n12b/stats.py": "68c2ece46adfd54d0ce31b11d3cf4527d2c9ce77ff4276fa61ec2cfc641ed222",
+  "src/n12b/stimuli.py": "6c1d68bff73573e50daaff8644c5dd3e7f16c8133dbfb927b536f65064689a3b",
+  "tests/test_n12b.py": "6731cb613c425e545127f80fe3e153792c933fe7f9fa3d2377030ca3a468b88f",
+  "tests/test_n12b_analysis.py": "d1e202d2e82b8885f5c1b8bbf2a7391340ab041732dcf8a629cd040edb2d642e",
+  "tests/test_n12b_runner_resume.py": "dfffef3b12ba3e40cfb01e5e5d7f19cc6fbc3a3326d196de771ae43c774f8e6d",
+  "tests/test_n12b_shared_forward.py": "d460e4bce8c5ec8339edc7d36c6be297e7728611682dc73fda0918d2f138a4c8",
+  "tools/analyze_budget_design.py": "9349f4896ea8ebbc03f0edfdf1a8e8a567af874a2b20be1cd3356a30054751be",
+  "tools/analyze_n12b.py": "a4b9fea61952d5a6a8e604aa23be46779f32d5e28e41fd665e78ee6720b37005",
+  "tools/build_n12b_manifest.py": "f630b71ca4fadefc4dda4a8fd9b27f67c452a2492b0f5775ebddc389d54c7e73",
+  "tools/build_n12b_stimuli.py": "e5bf887c7aefc9bf493b2580fda3c51cdf08952a684dc2c6cdc4b0b5a180f655",
+  "tools/costs_n12b_v1.py": "7347785da3077c00763f8a34489220e5c6964274f3177e09d74c4fde8b075693",
+  "tools/power_n12b.py": "1ac2b44aa8c57eddb39cc86dff632dcaffc79c6f532d470c356a2b704b5eaf67",
+  "tools/power_n12b_size.py": "d080028b0a42ad8e65f0a6347b7039f695d0e0469f4b06320e3bd6c8e1c15758",
+  "tools/report_shared_forward_tiny.py": "22867b47398c83f9bf90ce6e85b4df3d9dd25914774dd28cd21ba298430aea7f",
+  "tools/simulate_n12b_outputs.py": "d8bf1e535945ed1488a9bce267038d1dbec5c0f8e5fdac495f7773e9f88169ae",
+  "tools/validate_n12b_stimuli.py": "5456e2ad3b347b19dd42a376b89ae1c32f8590560f7e86e354ca76344016308f",
+  "tools/write_prefix_examples.py": "6f4bb8c071a676ab2e6e7c09034ca4af979119f7306c7cff81f57ef68283c727"
+ },
+ "git_head_at_build": "946fc19125de5cd582edba38cc80359ebf5c97dc",
+ "manifest": "n12b-v1",
+ "model": {
+  "attention": "eager",
+  "excluded": "P = 6-8 (untrained)",
+  "experts": "bf16 dequantized",
+  "loop_counts": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "main_shard_sha256": "79e60b65c4f2a2a5acdb8e3c7b6994bf00da5477f45d18027afbfad752a64595",
+  "repo": "thinkingmachines/TML-d24-varloop-research",
+  "revision": "c90921bd5f78df6c8168173b9f8a3a850320c594",
+  "torch": "2.9.1+cu129",
+  "transformers": "5.24.0"
+ },
+ "pins": {
+  "tokenizer_sha256": "7f332727f9a3f093dd452a39cc978e6757627e5dad1b0673aa4e75174f236dd6",
+  "verification": "n12b/pin_verification.json"
+ },
+ "primary": {
+  "cell": "FULL, r = 2 (all families)",
+  "contrasts": [
+   "P3-P1",
+   "P5-P3"
+  ],
+  "equivalence": "TOST: 90% family-bootstrap CI inside (-0.10, +0.10)",
+  "inference": "family-level means of within-item contrasts; sign-flip p (10,000); family percentile bootstrap (10,000); fixed seeds",
+  "key_secondary": "privileged P=3: quadratic contrast P3-(P1+P5)/2 (Holm over 2 outcomes) > 0 and P5-P3 95% CI upper < 0",
+  "multiplicity": "Holm over the 4 superiority tests, alpha 0.05",
+  "outcomes": [
+   "target",
+   "progress"
+  ],
+  "sesoi": 0.1
+ },
+ "relation_to_note12": "new study; pilot-v1 and calib-v1 remain closed; no pooling of observations",
+ "status": "FROZEN at git tag n12b-v1-manifest (owner approval 2026-11-25); launch requires separate approval",
+ "validity_gates": {
+  "C0": {
+   "archived_reference": "diagnostic only: shared-forward P=1..5 on the 360 archived pilot-v1 no-CoT prompts vs their archived per-P first-token log-probs (different session). Reported: argmax agreement and max |delta normalised log-prob|. Not a gate, because the archived runs differ in session and order; the same-session independent forwards are the gate.",
+   "argmax_margin_min": 0.02,
+   "argmax_rule": "argmax over the 40 candidates must be identical whenever the direct forward's top-1 minus top-2 normalised log-prob margin is >= argmax_margin_min; below that margin identity is reported, not required",
+   "description": "Pre-registered numerical acceptance criteria for the shared forward (arm C0). Every C0 item x P = 1..5 must satisfy ALL per-row criteria against an independent full forward at that P in the same session; otherwise STOP before C1, revise offline, and seek approval before re-running. Approximate outputs are never used.",
+   "determinism_baseline": "for 24 C0 items, a second direct forward at P=3 and P=5. If direct-vs-direct differences already exceed any tolerance above, the tolerances are unattainable on this hardware: STOP (do not loosen tolerances post hoc)",
+   "dtype": "bfloat16 weights (experts dequantized), fp32 logits after softcap, eager attention, batch 1, no cache, logits at the forced-answer position",
+   "max_abs_logit": 0.05,
+   "max_abs_norm_logprob": 0.02,
+   "max_tv": 0.005,
+   "offline_tiny_model": "tests/test_n12b_shared_forward.py: fp32 max |logit diff| <= 1e-5; bf16 <= max_abs_logit; exits differ across P; 96 visits; config loop count ignored",
+   "structural": "shared forward: 96 decoder-layer visits and 5 exits; each direct forward: V2-V5 structural checks at its P (12+12P visits, 60(P-1) message calls, 24+12(P-1) cache layers when cached, 13+12P hidden states)"
+  },
+  "analysis": {
+   "copy_min": 0.9,
+   "exec_fail_max": 0.02,
+   "mass_median_min": 0.8,
+   "natural_end_min": 0.95
+  }
+ }
+}

@@ -1,0 +1,579 @@
+Shutdown scheduled for Wed 2026-11-25 18:02:58 UTC, use 'shutdown -c' to cancel.
+started Wed Nov 25 15:39:58 UTC 2026 deadline=1795630114 watchdog=+143min gcs=gs://<RUN_BUCKET>/run-20261125T153834Z
+Copying file://- to gs://<RUN_BUCKET>/run-20261125T153834Z/status/started
+  
+...
+Copying gs://<RUN_BUCKET>/run-20261125T153834Z/code/bench.py to file:///var/n12/bench.py
+Copying gs://<RUN_BUCKET>/run-20261125T153834Z/code/diagnostic_stimuli.json to file:///var/n12/diagnostic_stimuli.json
+  
+Copying gs://<RUN_BUCKET>/run-20261125T153834Z/code/n12b_bundle.tar.gz to file:///var/n12/n12b_bundle.tar.gz
+Copying gs://<RUN_BUCKET>/run-20261125T153834Z/code/requirements-spike.txt to file:///var/n12/requirements-spike.txt
+.....
+
+Average throughput: 1.6MiB/s
+bundle extracted: 38 entries
+resume files: 
+python: /usr/bin/python3
+Wed Nov 25 15:40:11 2026       
++-----------------------------------------------------------------------------------------+
+| NVIDIA-SMI 580.178.04             Driver Version: 580.178.04     CUDA Version: 13.0     |
++-----------------------------------------+------------------------+----------------------+
+| GPU  Name                 Persistence-M | Bus-Id          Disp.A | Volatile Uncorr. ECC |
+| Fan  Temp   Perf          Pwr:Usage/Cap |           Memory-Usage | GPU-Util  Compute M. |
+|                                         |                        |               MIG M. |
+|=========================================+========================+======================|
+|   0  NVIDIA RTX PRO 6000 Blac...    On  |   00000000:05:00.0 Off |                    0 |
+| N/A   28C    P8             31W /  600W |       0MiB /  97887MiB |      0%      Default |
+|                                         |                        |             Disabled |
++-----------------------------------------+------------------------+----------------------+
+
++-----------------------------------------------------------------------------------------+
+| Processes:                                                                              |
+|  GPU   GI   CI              PID   Type   Process name                        GPU Memory |
+|        ID   ID                                                               Usage      |
+|=========================================================================================|
+|  No running processes found                                                             |
++-----------------------------------------------------------------------------------------+
+The virtual environment was not created successfully because ensurepip is not
+available.  On Debian/Ubuntu systems, you need to install the python3-venv
+package using the following command.
+
+    apt install python3.12-venv
+
+You may need to use sudo with that command.  After installing the python3-venv
+package, recreate your virtual environment.
+
+Failing command: /var/n12/venv/bin/python3
+
+env mode: venv-without-pip
+python (after env): /var/n12/venv/bin/python
+2.9.1+cu129 5.24.0 True
+Copying file:///var/n12/pip-freeze.txt to gs://<RUN_BUCKET>/run-20261125T153834Z/pip-freeze.txt
+  
+..
+env_setup_s=16
+Copying file:///var/n12/env_setup.txt to gs://<RUN_BUCKET>/run-20261125T153834Z/env_setup.txt
+  
+.
+torchaudio import fails (OSError: Could not load this library: /usr/local/lib/python3.12/dist-packages/torchaudio/lib/_torchaudio.abi3.so); installing shim
+model module import OK
+entry: run_n12b.py (/var/n12/n12b/run_n12b.py)
+Copying file:///var/n12/results.json to gs://<RUN_BUCKET>/run-20261125T153834Z/results.json
+  
+..
+Copying file:///var/n12/results.json to gs://<RUN_BUCKET>/run-20261125T153834Z/results.json
+  
+...
+Fetching 9 files:   0%|          | 0/9 [00:00<?, ?it/s]Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Fetching 9 files:  11%|█         | 1/9 [00:00<00:00,  9.66it/s]Fetching 9 files:  89%|████████▉ | 8/9 [00:00<00:00, 12.01it/s]Fetching 9 files: 100%|██████████| 9/9 [00:01<00:00,  8.50it/s]
+Writing model shards:   0%|          | 0/1 [00:00<?, ?it/s]Writing model shards: 100%|██████████| 1/1 [00:00<00:00,  6.23it/s]Writing model shards: 100%|██████████| 1/1 [00:00<00:00,  6.22it/s]
+Loading weights:   0%|          | 0/719 [00:00<?, ?it/s]Loading weights: 100%|██████████| 719/719 [00:00<00:00, 14948.62it/s]
+[transformers] `causal_conv1d_fn` is falling back to its reference PyTorch implementation because `causal_conv1d` is not installed. This is correct but much slower; install `causal_conv1d` for the optimized kernel.
+[transformers] `past_key_values`/`cache_params` are deprecated. Use `cache` instead.
+[transformers] `causal_conv1d_update` is falling back to its reference PyTorch implementation because `causal_conv1d` is not installed. This is correct but much slower; install `causal_conv1d` for the optimized kernel.
+Loading weights:   0%|          | 0/719 [00:00<?, ?it/s]Loading weights: 100%|██████████| 719/719 [00:00<00:00, 19802.38it/s]
+Copying file:///var/n12/results.json to gs://<RUN_BUCKET>/run-20261125T153834Z/results.json
+  
+....
+Fetching 12 files:   0%|          | 0/12 [00:00<?, ?it/s]Fetching 12 files:  83%|████████▎ | 10/12 [00:00<00:00, 80.94it/s]Fetching 12 files:  92%|█████████▏| 11/12 [00:11<00:00, 80.94it/s]Fetching 12 files: 100%|██████████| 12/12 [01:04<00:00,  7.17s/it]Fetching 12 files: 100%|██████████| 12/12 [01:04<00:00,  5.38s/it]
+Copying file:///var/n12/results.json to gs://<RUN_BUCKET>/run-20261125T153834Z/results.json
+  
+...
+Copying file:///var/n12/results.json to gs://<RUN_BUCKET>/run-20261125T153834Z/results.json
+  
+.
+[transformers] Unknown quantization type, got modelopt - supported types are: ['awq', 'bitsandbytes_4bit', 'bitsandbytes_8bit', 'gptq', 'aqlm', 'quanto', 'quark', 'fouroversix', 'fp_quant', 'eetq', 'higgs', 'hqq', 'compressed-tensors', 'fbgemm_fp8', 'torchao', 'bitnet', 'vptq', 'spqr', 'fp8', 'gguf', 'nvfp4', 'mxfp8', 'auto-round', 'mxfp4', 'metal', 'sinq', 'gemma']. Hence, we will skip the quantization. To remove the warning, you can delete the quantization_config attribute in config.json
+Loading weights:   0%|          | 0/1115 [00:00<?, ?it/s]Loading weights:   6%|▌         | 65/1115 [00:00<00:03, 277.33it/s]Loading weights:   9%|▊         | 95/1115 [00:00<00:03, 285.91it/s]Loading weights:  11%|█▏        | 126/1115 [00:00<00:04, 225.32it/s]Loading weights:  15%|█▌        | 168/1115 [00:00<00:04, 225.08it/s]Loading weights:  21%|██        | 233/1115 [00:00<00:02, 325.43it/s]Loading weights:  24%|██▍       | 271/1115 [00:00<00:02, 299.10it/s]Loading weights:  27%|██▋       | 305/1115 [00:01<00:02, 303.45it/s]Loading weights:  33%|███▎      | 363/1115 [00:01<00:02, 372.68it/s]Loading weights:  36%|███▌      | 404/1115 [00:01<00:02, 310.69it/s]Loading weights:  39%|███▉      | 439/1115 [00:01<00:02, 317.84it/s]Loading weights:  44%|████▍     | 494/1115 [00:01<00:01, 311.94it/s]Loading weights:  50%|█████     | 560/1115 [00:01<00:01, 333.63it/s]Loading weights:  54%|█████▍    | 602/1115 [00:01<00:01, 338.34it/s]/var/n12/venv/lib/python3.12/site-packages/transformers/core_model_loading.py:810: UserWarning: No PYTORCH_KERNEL_CACHE_PATH or HOME environment variable set! This disables kernel caching. (Triggered internally at /pytorch/aten/src/ATen/native/cuda/jit_utils.cpp:1471.)
+  values = values * torch.exp2(block_scale - 127)[..., None]
+Loading weights:  57%|█████▋    | 637/1115 [00:02<00:03, 124.34it/s]Loading weights: 100%|██████████| 1115/1115 [00:02<00:00, 396.87it/s]
+Copying file:///var/n12/results.json to gs://<RUN_BUCKET>/run-20261125T153834Z/results.json
+  
+.
+Copying file:///var/n12/results.json to gs://<RUN_BUCKET>/run-20261125T153834Z/results.json
+  
+...
+Copying file:///var/n12/results.json to gs://<RUN_BUCKET>/run-20261125T153834Z/results.json
+  
+...
+Copying file:///var/n12/results.json to gs://<RUN_BUCKET>/run-20261125T153834Z/results.json
+  
+..
+Copying file:///var/n12/results.json to gs://<RUN_BUCKET>/run-20261125T153834Z/results.json
+  
+...
+Copying file:///var/n12/results.json to gs://<RUN_BUCKET>/run-20261125T153834Z/results.json
+  
+.
+Copying file:///var/n12/raw_c0.20261125T154034Z-b778d420.jsonl to gs://<RUN_BUCKET>/run-20261125T153834Z/raw_c0.20261125T154034Z-b778d420.jsonl
+  
+..
+Copying file:///var/n12/raw_c0_archived_diag.20261125T154034Z-b778d420.jsonl to gs://<RUN_BUCKET>/run-20261125T153834Z/raw_c0_archived_diag.20261125T154034Z-b778d420.jsonl
+  
+...
+Copying file:///var/n12/results.json to gs://<RUN_BUCKET>/run-20261125T153834Z/results.json
+  
+....
+Copying file:///var/n12/results.json to gs://<RUN_BUCKET>/run-20261125T153834Z/results.json
+  
+...
+Copying file:///var/n12/raw_c1.jsonl to gs://<RUN_BUCKET>/run-20261125T153834Z/raw_c1.jsonl
+  
+.....
+Copying file:///var/n12/results.json to gs://<RUN_BUCKET>/run-20261125T153834Z/results.json
+  
+.
+Copying file:///var/n12/raw_c1.jsonl to gs://<RUN_BUCKET>/run-20261125T153834Z/raw_c1.jsonl
+  
+....
+Copying file:///var/n12/results.json to gs://<RUN_BUCKET>/run-20261125T153834Z/results.json
+  
+..
+Copying file:///var/n12/raw_c1.jsonl to gs://<RUN_BUCKET>/run-20261125T153834Z/raw_c1.jsonl
+  
+.....
+Copying file:///var/n12/results.json to gs://<RUN_BUCKET>/run-20261125T153834Z/results.json
+  
+.
+Copying file:///var/n12/raw_c1.jsonl to gs://<RUN_BUCKET>/run-20261125T153834Z/raw_c1.jsonl
+  
+....
+Copying file:///var/n12/results.json to gs://<RUN_BUCKET>/run-20261125T153834Z/results.json
+  
+....
+Copying file:///var/n12/raw_c1.jsonl to gs://<RUN_BUCKET>/run-20261125T153834Z/raw_c1.jsonl
+  
+.....
+Copying file:///var/n12/results.json to gs://<RUN_BUCKET>/run-20261125T153834Z/results.json
+  
+..
+Copying file:///var/n12/raw_c1.jsonl to gs://<RUN_BUCKET>/run-20261125T153834Z/raw_c1.jsonl
+  
+......
+Copying file:///var/n12/results.json to gs://<RUN_BUCKET>/run-20261125T153834Z/results.json
+  
+....
+Copying file:///var/n12/raw_c1.jsonl to gs://<RUN_BUCKET>/run-20261125T153834Z/raw_c1.jsonl
+  
+......
+Copying file:///var/n12/results.json to gs://<RUN_BUCKET>/run-20261125T153834Z/results.json
+  
+...
+Copying file:///var/n12/raw_c1.jsonl to gs://<RUN_BUCKET>/run-20261125T153834Z/raw_c1.jsonl
+  
+......
+Copying file:///var/n12/results.json to gs://<RUN_BUCKET>/run-20261125T153834Z/results.json
+  
+...
+Copying file:///var/n12/raw_c1.jsonl to gs://<RUN_BUCKET>/run-20261125T153834Z/raw_c1.jsonl
+  
+.....
+Copying file:///var/n12/results.json to gs://<RUN_BUCKET>/run-20261125T153834Z/results.json
+  
+...
+Copying file:///var/n12/raw_c1.jsonl to gs://<RUN_BUCKET>/run-20261125T153834Z/raw_c1.jsonl
+  
+.....
+Copying file:///var/n12/results.json to gs://<RUN_BUCKET>/run-20261125T153834Z/results.json
+  
+...
+Copying file:///var/n12/raw_c1.jsonl to gs://<RUN_BUCKET>/run-20261125T153834Z/raw_c1.jsonl
+  
+......
+Copying file:///var/n12/results.json to gs://<RUN_BUCKET>/run-20261125T153834Z/results.json
+  
+..
+Copying file:///var/n12/raw_c1.jsonl to gs://<RUN_BUCKET>/run-20261125T153834Z/raw_c1.jsonl
+  
+....
+Copying file:///var/n12/results.json to gs://<RUN_BUCKET>/run-20261125T153834Z/results.json
+  
+....
+Copying file:///var/n12/raw_c1.jsonl to gs://<RUN_BUCKET>/run-20261125T153834Z/raw_c1.jsonl
+  
+.......
+Copying file:///var/n12/results.json to gs://<RUN_BUCKET>/run-20261125T153834Z/results.json
+  
+....
+Copying file:///var/n12/raw_c1.jsonl to gs://<RUN_BUCKET>/run-20261125T153834Z/raw_c1.jsonl
+  
+........
+Copying file:///var/n12/results.json to gs://<RUN_BUCKET>/run-20261125T153834Z/results.json
+  
+..
+Copying file:///var/n12/raw_c1.jsonl to gs://<RUN_BUCKET>/run-20261125T153834Z/raw_c1.jsonl
+  
+.......
+Copying file:///var/n12/results.json to gs://<RUN_BUCKET>/run-20261125T153834Z/results.json
+  
+....
+Copying file:///var/n12/raw_c1.jsonl to gs://<RUN_BUCKET>/run-20261125T153834Z/raw_c1.jsonl
+  
+.......
+Copying file:///var/n12/results.json to gs://<RUN_BUCKET>/run-20261125T153834Z/results.json
+  
+...
+Copying file:///var/n12/raw_c1.jsonl to gs://<RUN_BUCKET>/run-20261125T153834Z/raw_c1.jsonl
+  
+.....
+Copying file:///var/n12/results.json to gs://<RUN_BUCKET>/run-20261125T153834Z/results.json
+  
+..
+Copying file:///var/n12/raw_c1.jsonl to gs://<RUN_BUCKET>/run-20261125T153834Z/raw_c1.jsonl
+  
+.......
+Copying file:///var/n12/results.json to gs://<RUN_BUCKET>/run-20261125T153834Z/results.json
+  
+..
+Copying file:///var/n12/raw_c1.jsonl to gs://<RUN_BUCKET>/run-20261125T153834Z/raw_c1.jsonl
+  
+........
+Copying file:///var/n12/results.json to gs://<RUN_BUCKET>/run-20261125T153834Z/results.json
+  
+.
+Copying file:///var/n12/raw_c1.jsonl to gs://<RUN_BUCKET>/run-20261125T153834Z/raw_c1.jsonl
+  
+......
+Copying file:///var/n12/results.json to gs://<RUN_BUCKET>/run-20261125T153834Z/results.json
+  
+...
+Copying file:///var/n12/raw_c1.jsonl to gs://<RUN_BUCKET>/run-20261125T153834Z/raw_c1.jsonl
+  
+......
+Copying file:///var/n12/results.json to gs://<RUN_BUCKET>/run-20261125T153834Z/results.json
+  
+....
+Copying file:///var/n12/raw_c1.jsonl to gs://<RUN_BUCKET>/run-20261125T153834Z/raw_c1.jsonl
+  
+......
+Copying file:///var/n12/results.json to gs://<RUN_BUCKET>/run-20261125T153834Z/results.json
+  
+...
+Copying file:///var/n12/raw_c1.jsonl to gs://<RUN_BUCKET>/run-20261125T153834Z/raw_c1.jsonl
+  
+......
+Copying file:///var/n12/results.json to gs://<RUN_BUCKET>/run-20261125T153834Z/results.json
+  
+.....
+Copying file:///var/n12/raw_c1.jsonl to gs://<RUN_BUCKET>/run-20261125T153834Z/raw_c1.jsonl
+  
+........
+Copying file:///var/n12/results.json to gs://<RUN_BUCKET>/run-20261125T153834Z/results.json
+  
+.
+Copying file:///var/n12/raw_c1.jsonl to gs://<RUN_BUCKET>/run-20261125T153834Z/raw_c1.jsonl
+  
+..........
+Copying file:///var/n12/results.json to gs://<RUN_BUCKET>/run-20261125T153834Z/results.json
+  
+.
+Copying file:///var/n12/raw_c1.jsonl to gs://<RUN_BUCKET>/run-20261125T153834Z/raw_c1.jsonl
+  
+........
+Copying file:///var/n12/results.json to gs://<RUN_BUCKET>/run-20261125T153834Z/results.json
+  
+.
+Copying file:///var/n12/raw_c1.jsonl to gs://<RUN_BUCKET>/run-20261125T153834Z/raw_c1.jsonl
+  
+.........
+Copying file:///var/n12/results.json to gs://<RUN_BUCKET>/run-20261125T153834Z/results.json
+  
+....
+Copying file:///var/n12/raw_c1.jsonl to gs://<RUN_BUCKET>/run-20261125T153834Z/raw_c1.jsonl
+  
+.......
+Copying file:///var/n12/results.json to gs://<RUN_BUCKET>/run-20261125T153834Z/results.json
+  
+...
+Copying file:///var/n12/raw_c1.jsonl to gs://<RUN_BUCKET>/run-20261125T153834Z/raw_c1.jsonl
+  
+........
+Copying file:///var/n12/results.json to gs://<RUN_BUCKET>/run-20261125T153834Z/results.json
+  
+..
+Copying file:///var/n12/raw_c1.jsonl to gs://<RUN_BUCKET>/run-20261125T153834Z/raw_c1.jsonl
+  
+........
+Copying file:///var/n12/results.json to gs://<RUN_BUCKET>/run-20261125T153834Z/results.json
+  
+....
+Copying file:///var/n12/raw_c1.jsonl to gs://<RUN_BUCKET>/run-20261125T153834Z/raw_c1.jsonl
+  
+.........
+Copying file:///var/n12/results.json to gs://<RUN_BUCKET>/run-20261125T153834Z/results.json
+  
+.
+Copying file:///var/n12/raw_c1.jsonl to gs://<RUN_BUCKET>/run-20261125T153834Z/raw_c1.jsonl
+  
+......
+Copying file:///var/n12/results.json to gs://<RUN_BUCKET>/run-20261125T153834Z/results.json
+  
+.
+Copying file:///var/n12/raw_c1.jsonl to gs://<RUN_BUCKET>/run-20261125T153834Z/raw_c1.jsonl
+  
+......
+Copying file:///var/n12/results.json to gs://<RUN_BUCKET>/run-20261125T153834Z/results.json
+  
+...
+Copying file:///var/n12/raw_c1.jsonl to gs://<RUN_BUCKET>/run-20261125T153834Z/raw_c1.jsonl
+  
+.......
+Copying file:///var/n12/results.json to gs://<RUN_BUCKET>/run-20261125T153834Z/results.json
+  
+....
+Copying file:///var/n12/raw_c1.jsonl to gs://<RUN_BUCKET>/run-20261125T153834Z/raw_c1.jsonl
+  
+.........
+Copying file:///var/n12/results.json to gs://<RUN_BUCKET>/run-20261125T153834Z/results.json
+  
+.
+Copying file:///var/n12/raw_c1.jsonl to gs://<RUN_BUCKET>/run-20261125T153834Z/raw_c1.jsonl
+  
+...........
+
+Average throughput: 70.4MiB/s
+Copying file:///var/n12/results.json to gs://<RUN_BUCKET>/run-20261125T153834Z/results.json
+  
+.
+Copying file:///var/n12/raw_c1.jsonl to gs://<RUN_BUCKET>/run-20261125T153834Z/raw_c1.jsonl
+  
+........
+
+Average throughput: 83.4MiB/s
+Copying file:///var/n12/results.json to gs://<RUN_BUCKET>/run-20261125T153834Z/results.json
+  
+....
+Copying file:///var/n12/raw_c1.jsonl to gs://<RUN_BUCKET>/run-20261125T153834Z/raw_c1.jsonl
+  
+.......
+
+Average throughput: 76.6MiB/s
+Copying file:///var/n12/results.json to gs://<RUN_BUCKET>/run-20261125T153834Z/results.json
+  
+..
+Copying file:///var/n12/raw_c1.jsonl to gs://<RUN_BUCKET>/run-20261125T153834Z/raw_c1.jsonl
+  
+........
+
+Average throughput: 83.7MiB/s
+Copying file:///var/n12/results.json to gs://<RUN_BUCKET>/run-20261125T153834Z/results.json
+  
+...
+Copying file:///var/n12/raw_c1.jsonl to gs://<RUN_BUCKET>/run-20261125T153834Z/raw_c1.jsonl
+  
+.........
+
+Average throughput: 78.2MiB/s
+Copying file:///var/n12/results.json to gs://<RUN_BUCKET>/run-20261125T153834Z/results.json
+  
+....
+Copying file:///var/n12/raw_c1.jsonl to gs://<RUN_BUCKET>/run-20261125T153834Z/raw_c1.jsonl
+  
+..........
+
+Average throughput: 74.9MiB/s
+Copying file:///var/n12/results.json to gs://<RUN_BUCKET>/run-20261125T153834Z/results.json
+  
+....
+Copying file:///var/n12/raw_c1.jsonl to gs://<RUN_BUCKET>/run-20261125T153834Z/raw_c1.jsonl
+  
+.......
+
+Average throughput: 74.8MiB/s
+Copying file:///var/n12/results.json to gs://<RUN_BUCKET>/run-20261125T153834Z/results.json
+  
+.
+Copying file:///var/n12/raw_c1.jsonl to gs://<RUN_BUCKET>/run-20261125T153834Z/raw_c1.jsonl
+  
+.........
+
+Average throughput: 73.2MiB/s
+Copying file:///var/n12/results.json to gs://<RUN_BUCKET>/run-20261125T153834Z/results.json
+  
+..
+Copying file:///var/n12/raw_c1.jsonl to gs://<RUN_BUCKET>/run-20261125T153834Z/raw_c1.jsonl
+  
+.......
+
+Average throughput: 71.3MiB/s
+Copying file:///var/n12/results.json to gs://<RUN_BUCKET>/run-20261125T153834Z/results.json
+  
+...
+Copying file:///var/n12/raw_c1.jsonl to gs://<RUN_BUCKET>/run-20261125T153834Z/raw_c1.jsonl
+  
+..........
+
+Average throughput: 74.2MiB/s
+Copying file:///var/n12/results.json to gs://<RUN_BUCKET>/run-20261125T153834Z/results.json
+  
+...
+Copying file:///var/n12/raw_c1.jsonl to gs://<RUN_BUCKET>/run-20261125T153834Z/raw_c1.jsonl
+  
+.........
+
+Average throughput: 72.7MiB/s
+Copying file:///var/n12/results.json to gs://<RUN_BUCKET>/run-20261125T153834Z/results.json
+  
+...
+Copying file:///var/n12/raw_c1.jsonl to gs://<RUN_BUCKET>/run-20261125T153834Z/raw_c1.jsonl
+  
+.........
+
+Average throughput: 75.7MiB/s
+Copying file:///var/n12/results.json to gs://<RUN_BUCKET>/run-20261125T153834Z/results.json
+  
+..
+Copying file:///var/n12/raw_c1.jsonl to gs://<RUN_BUCKET>/run-20261125T153834Z/raw_c1.jsonl
+  
+.........
+
+Average throughput: 82.4MiB/s
+Copying file:///var/n12/results.json to gs://<RUN_BUCKET>/run-20261125T153834Z/results.json
+  
+..
+Copying file:///var/n12/raw_c1.jsonl to gs://<RUN_BUCKET>/run-20261125T153834Z/raw_c1.jsonl
+  
+..........
+
+Average throughput: 68.4MiB/s
+Copying file:///var/n12/results.json to gs://<RUN_BUCKET>/run-20261125T153834Z/results.json
+  
+.
+Copying file:///var/n12/raw_c1.jsonl to gs://<RUN_BUCKET>/run-20261125T153834Z/raw_c1.jsonl
+  
+...........
+
+Average throughput: 73.9MiB/s
+Copying file:///var/n12/results.json to gs://<RUN_BUCKET>/run-20261125T153834Z/results.json
+  
+.
+Copying file:///var/n12/raw_c1.jsonl to gs://<RUN_BUCKET>/run-20261125T153834Z/raw_c1.jsonl
+  
+..........
+
+Average throughput: 71.6MiB/s
+Copying file:///var/n12/results.json to gs://<RUN_BUCKET>/run-20261125T153834Z/results.json
+  
+.
+Copying file:///var/n12/raw_c1.jsonl to gs://<RUN_BUCKET>/run-20261125T153834Z/raw_c1.jsonl
+  
+............
+
+Average throughput: 66.5MiB/s
+Copying file:///var/n12/results.json to gs://<RUN_BUCKET>/run-20261125T153834Z/results.json
+  
+..
+Copying file:///var/n12/raw_c1.jsonl to gs://<RUN_BUCKET>/run-20261125T153834Z/raw_c1.jsonl
+  
+.........
+
+Average throughput: 71.8MiB/s
+Copying file:///var/n12/results.json to gs://<RUN_BUCKET>/run-20261125T153834Z/results.json
+  
+...
+Copying file:///var/n12/raw_c1.jsonl to gs://<RUN_BUCKET>/run-20261125T153834Z/raw_c1.jsonl
+  
+.........
+
+Average throughput: 70.1MiB/s
+Copying file:///var/n12/results.json to gs://<RUN_BUCKET>/run-20261125T153834Z/results.json
+  
+...
+Copying file:///var/n12/raw_c1.jsonl to gs://<RUN_BUCKET>/run-20261125T153834Z/raw_c1.jsonl
+  
+........
+
+Average throughput: 72.0MiB/s
+Copying file:///var/n12/results.json to gs://<RUN_BUCKET>/run-20261125T153834Z/results.json
+  
+.
+Copying file:///var/n12/raw_c1.jsonl to gs://<RUN_BUCKET>/run-20261125T153834Z/raw_c1.jsonl
+  
+........
+
+Average throughput: 77.1MiB/s
+Copying file:///var/n12/results.json to gs://<RUN_BUCKET>/run-20261125T153834Z/results.json
+  
+....
+Copying file:///var/n12/results.json to gs://<RUN_BUCKET>/run-20261125T153834Z/results.json
+  
+....
+Copying file:///var/n12/raw_c2.jsonl to gs://<RUN_BUCKET>/run-20261125T153834Z/raw_c2.jsonl
+  
+.....
+Copying file:///var/n12/results.json to gs://<RUN_BUCKET>/run-20261125T153834Z/results.json
+  
+....
+Copying file:///var/n12/raw_c2.jsonl to gs://<RUN_BUCKET>/run-20261125T153834Z/raw_c2.jsonl
+  
+...
+Copying file:///var/n12/results.json to gs://<RUN_BUCKET>/run-20261125T153834Z/results.json
+  
+..
+Copying file:///var/n12/raw_c2.jsonl to gs://<RUN_BUCKET>/run-20261125T153834Z/raw_c2.jsonl
+  
+....
+Copying file:///var/n12/results.json to gs://<RUN_BUCKET>/run-20261125T153834Z/results.json
+  
+.
+Copying file:///var/n12/raw_c2.jsonl to gs://<RUN_BUCKET>/run-20261125T153834Z/raw_c2.jsonl
+  
+.....
+Copying file:///var/n12/results.json to gs://<RUN_BUCKET>/run-20261125T153834Z/results.json
+  
+...
+Copying file:///var/n12/raw_c2.jsonl to gs://<RUN_BUCKET>/run-20261125T153834Z/raw_c2.jsonl
+  
+......
+Copying file:///var/n12/results.json to gs://<RUN_BUCKET>/run-20261125T153834Z/results.json
+  
+....
+Copying file:///var/n12/raw_c2.jsonl to gs://<RUN_BUCKET>/run-20261125T153834Z/raw_c2.jsonl
+  
+.......
+Copying file:///var/n12/results.json to gs://<RUN_BUCKET>/run-20261125T153834Z/results.json
+  
+.
+Copying file:///var/n12/raw_c2.jsonl to gs://<RUN_BUCKET>/run-20261125T153834Z/raw_c2.jsonl
+  
+....
+Copying file:///var/n12/results.json to gs://<RUN_BUCKET>/run-20261125T153834Z/results.json
+  
+.
+Copying file:///var/n12/raw_c2.jsonl to gs://<RUN_BUCKET>/run-20261125T153834Z/raw_c2.jsonl
+  
+.....
+Copying file:///var/n12/results.json to gs://<RUN_BUCKET>/run-20261125T153834Z/results.json
+  
+...
+Copying file:///var/n12/raw_c2.jsonl to gs://<RUN_BUCKET>/run-20261125T153834Z/raw_c2.jsonl
+  
+........
+Copying file:///var/n12/results.json to gs://<RUN_BUCKET>/run-20261125T153834Z/results.json
+  
+...
+Copying file:///var/n12/raw_c2.jsonl to gs://<RUN_BUCKET>/run-20261125T153834Z/raw_c2.jsonl
+  
+.....
+Copying file:///var/n12/results.json to gs://<RUN_BUCKET>/run-20261125T153834Z/results.json
+  
+..
+Copying file:///var/n12/raw_c2.jsonl to gs://<RUN_BUCKET>/run-20261125T153834Z/raw_c2.jsonl
+  
+......
+Copying file:///var/n12/results.json to gs://<RUN_BUCKET>/run-20261125T153834Z/results.json
+  
+....
+Copying file:///var/n12/raw_c2.jsonl to gs://<RUN_BUCKET>/run-20261125T153834Z/raw_c2.jsonl
+  
+.......
+Copying file:///var/n12/results.json to gs://<RUN_BUCKET>/run-20261125T153834Z/results.json
+  
+...
+Copying file:///var/n12/results.json to gs://<RUN_BUCKET>/run-20261125T153834Z/results.json
+  
+...
+Copying file:///var/n12/results.json to gs://<RUN_BUCKET>/run-20261125T153834Z/results.json
+  
+.
+Copying file:///var/log/n12-spike.log to gs://<RUN_BUCKET>/run-20261125T153834Z/n12-spike.log
+  

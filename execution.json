@@ -1,0 +1,14 @@
+{
+  "n12b-v1": {
+    "executed": true,
+    "note": "The original frozen protocol ran once, on 2026-11-25 (session 20261125T154034Z-b778d420); its records are in runs/n12b/. This public copy never re-executes it."
+  },
+  "gpu-smoke": {
+    "approved": false,
+    "note": "Workflow G (experiment/run_gpu.py smoke). Set to true only for your own run on your own GPU; it downloads the pinned checkpoint (about 19.5 GB)."
+  },
+  "public-rerun-full": {
+    "approved": false,
+    "note": "Workflow H (experiment/run_gpu.py full). Set to true only for your own complete rerun; it also needs --confirm-full."
+  }
+}

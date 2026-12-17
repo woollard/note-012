@@ -1,0 +1,24 @@
+Experiment Note 12 research artifact
+Copyright 2026 David M. Woollard
+
+The source code in this repository is licensed under the Apache License,
+Version 2.0 (see LICENSE). The offline reproduction uses only the Python
+standard library. The optional groups declared in pyproject.toml (tokenizers,
+torch, transformers, accelerate, safetensors, huggingface_hub) are third-party
+packages under their own licenses and are not redistributed here.
+
+Model. The experiment studies TML-d24-varloop-research, a research model by
+Thinking Machines Lab, Inc., released under the Apache License, Version 2.0,
+and subject to Thinking Machines Lab's Model Acceptable Use Policy. No model
+weights, tokenizer files or other model artifacts are included in this
+repository. The checkpoint is identified by its upstream revision
+(c90921bd5f78df6c8168173b9f8a3a850320c594) and verified by sha256.
+
+Model outputs. runs/n12b/ contains candidate log-probabilities and internal
+diagnostics read out from that model, and runs/pilot/pilot-v1-run1/raw_cot.jsonl
+contains reasoning traces it generated; data/namepool-v1.json records token ids
+from its tokenizer. These are included for research reproducibility.
+
+The pointer-chasing stimuli, reasoning prefixes, protocol and analysis code
+were written by the author or generated procedurally by the code. Every box
+name is invented.
